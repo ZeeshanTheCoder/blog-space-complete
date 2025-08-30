@@ -1,5 +1,5 @@
-import User from "../models/User.js";
-import Post from "../models/Post.js";
+import User from "../models/user.js";
+import Post from "../models/post.js";
 
 // Get all users (admin only)
 export const getUsers = async (req, res) => {

@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
-import Comment from "../models/Comment.js";
-import Post from "../models/Post.js";
+import Comment from "../models/comment.js";
+import Post from "../models/post.js";
 
 const isObjectId = (id) => mongoose.Types.ObjectId.isValid(id);
 

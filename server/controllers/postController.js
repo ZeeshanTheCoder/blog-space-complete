@@ -1,6 +1,6 @@
 import slugify from "slugify";
-import Post from "../models/Post.js";
-import PostView from "../models/PostView.js";
+import Post from "../models/post.js";
+import PostView from "../models/postView.js";
 
 export async function createPost(req, res) {
   try {
